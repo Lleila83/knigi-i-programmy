@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light">
+<title>Книги по высшей математике и программы для проектирования</title>
+<meta name="description" content="Учебники от Новикова до аспирантуры, физика в браузере и программы для деталей">
+<meta property="og:title" content="Книги по высшей математике и программы для проектирования">
+<meta property="og:description" content="Учебники от Новикова до аспирантуры, физика в браузере и программы для деталей">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d3f7a'/%3E%3Ctext x='16' y='24' font-size='24' text-anchor='middle' fill='white' font-family='Georgia'%3E∫%3C/text%3E%3C/svg%3E">
+<style>
+  :root { --ink:#17233b; --soft:#3d4a63; --blue:#1d4f9e; --blue-dark:#163d7c; --grid:#e8eff8; --field:#d9534f; --card:#fff; --line:#c5d3e6; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
+  body {
+    margin:0; color:var(--ink);
+    font:20px/1.5 "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color:#fafcff;
+    background-image:linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size:26px 26px;
+  }
+  .wrap { max-width:860px; margin:0 auto; padding:0 20px 72px 44px; position:relative; }
+  .wrap::before { content:""; position:absolute; top:0; bottom:0; left:24px; width:2px; background:var(--field); opacity:.55; }
+  header { padding:52px 0 20px; }
+  h1, h2 { font-family:Georgia, "Times New Roman", serif; font-weight:700; line-height:1.18; text-wrap:balance; }
+  h1 { font-size:clamp(33px, 6.6vw, 52px); margin:0 0 18px; }
+  .lead { font-size:22px; margin:0; max-width:32em; }
+  nav { display:flex; flex-wrap:wrap; gap:10px; margin:26px 0 0; }
+  nav a { background:#fff; border:1.5px solid var(--line); border-radius:8px; padding:9px 15px; color:var(--blue); text-decoration:none; font-weight:600; font-size:18px; }
+  nav a:hover { border-color:var(--blue); }
+  section { padding-top:46px; }
+  h2 { font-size:clamp(27px, 5vw, 36px); margin:0 0 8px; }
+  .note { margin:0 0 18px; color:var(--soft); max-width:34em; }
+  .card { background:var(--card); border:1.5px solid var(--line); border-radius:10px; padding:20px 22px; margin:0 0 14px; }
+  .card.main { border:2.5px solid var(--blue); }
+  .author { color:var(--soft); font-size:18px; margin:0 0 2px; }
+  h3 { font-size:23px; line-height:1.3; margin:0 0 8px; }
+  .card p { margin:0 0 14px; }
+  .card p.author { margin-bottom:2px; }
+  .card > :last-child { margin-bottom:0; }
+  .btn { display:inline-block; background:var(--blue); color:#fff; border:2px solid var(--blue); border-radius:8px; padding:12px 20px; font-family:inherit; font-size:19px; font-weight:600; line-height:1.25; text-decoration:none; cursor:pointer; }
+  .btn:hover { background:var(--blue-dark); border-color:var(--blue-dark); }
+  .btn.second { background:#fff; color:var(--blue); }
+  .btn.second:hover { background:#eef4fc; }
+  a:focus-visible, button:focus-visible { outline:3px solid #f0a020; outline-offset:3px; }
+  .where { display:block; color:var(--soft); font-size:18px; margin-top:10px; }
+  ul { margin:0; padding-left:1.1em; }
+  li { margin:0 0 10px; }
+  footer { margin-top:52px; color:var(--soft); font-size:18px; }
+  @media (max-width:560px) {
+    .wrap { padding:0 14px 56px 28px; }
+    .wrap::before { left:13px; }
+    header { padding-top:34px; }
+    .card { padding:17px 16px; }
+    .btn { display:block; text-align:center; width:100%; }
+  }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Книги по высшей математике и программы для проектирования</h1>
+  <p class="lead">Книги с кнопкой «Открыть книгу» бесплатные, открываются сразу на телефоне и на ноутбуке</p>
+  <nav aria-label="Разделы">
+    <a href="#novikov">Новиков</a>
+    <a href="#chisla">Числа</a>
+    <a href="#matan">Матанализ</a>
+    <a href="#logika">Логика</a>
+    <a href="#aspirantura">Аспирантура</a>
+    <a href="#vengry">Венгры</a>
+    <a href="#fizika">Физика</a>
+    <a href="#programmy">Программы</a>
+  </nav>
+</header>
+
+<section id="novikov">
+  <h2>Новиков</h2>
+  <p class="note">Подходят три автора с этой фамилией. Бесплатного законного файла этих книг не нашлось, их ищут в библиотеке, в магазине или у букинистов</p>
+
+  <div class="card main">
+    <p class="author">Пётр Новиков</p>
+    <h3>«Элементы математической логики»</h3>
+    <p>Классический учебник логики, издательство «Наука», 1973 год. Для развития логики подходит больше всего</p>
+    <button class="btn second" type="button" data-copy="Новиков П. С. Элементы математической логики, Наука, 1973">Скопировать название для поиска</button>
+  </div>
+  <div class="card">
+    <p class="author">Фёдор Новиков</p>
+    <h3>«Дискретная математика для бакалавров и магистров»</h3>
+    <p>Институтский учебник, издательство «Питер», 2014 год</p>
+    <button class="btn second" type="button" data-copy="Новиков Ф. А. Дискретная математика для бакалавров и магистров, Питер, 2014">Скопировать название для поиска</button>
+  </div>
+  <div class="card">
+    <p class="author">Сергей Новиков и Искандер Тайманов</p>
+    <h3>«Современные геометрические структуры и поля»</h3>
+    <p>Геометрия для аспирантуры</p>
+    <button class="btn second" type="button" data-copy="Новиков С. П., Тайманов И. А. Современные геометрические структуры и поля">Скопировать название для поиска</button>
+  </div>
+</section>
+
+<section id="chisla">
+  <h2>От простых чисел до комплексных</h2>
+  <p class="note">Книги стоят по порядку, от лёгкой к трудной</p>
+
+  <div class="card">
+    <p class="author">Александр Шень</p>
+    <h3>«Простые и составные числа»</h3>
+    <p>Тонкая брошюра, хорошее начало</p>
+    <a class="btn" href="https://math.ru/lib/files/pdf/shen/prime.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+  <div class="card">
+    <p class="author">Надежда Алфутова и Алексей Устинов</p>
+    <h3>«Алгебра и теория чисел»</h3>
+    <p>Большой сборник задач для математических школ</p>
+    <a class="btn" href="https://old.mccme.ru/free-books/pdf/alfutova.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+  <div class="card">
+    <p class="author">Яков Понарин</p>
+    <h3>«Алгебра комплексных чисел в геометрических задачах»</h3>
+    <p>Комплексные числа на понятных чертежах</p>
+    <a class="btn" href="https://math.ru/lib/files/pdf/Ponarin-complexn.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+  <div class="card">
+    <p class="author">Мишель Балазар</p>
+    <h3>«Асимптотический закон распределения простых чисел»</h3>
+    <p>Как простые числа расположены среди всех остальных. Уже институтский уровень</p>
+    <a class="btn" href="https://old.mccme.ru/free-books/dubna/balazard.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+</section>
+
+<section id="matan">
+  <h2>Матанализ</h2>
+
+  <div class="card">
+    <p class="author">Михаил Шубин</p>
+    <h3>«Математический анализ для решения физических задач»</h3>
+    <p>Короткая брошюра, чтобы быстро вспомнить главное</p>
+    <a class="btn" href="https://old.mccme.ru/free-books/mmmf-lectures/book.23.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+  <div class="card">
+    <p class="author">Сергей Львовский</p>
+    <h3>«Лекции по комплексному анализу»</h3>
+    <p>Функции комплексного переменного, старшие курсы</p>
+    <a class="btn" href="https://old.mccme.ru/free-books/lvovski/lvovski-complan.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+  <div class="card">
+    <p class="author">Григорий Фихтенгольц</p>
+    <h3>«Курс дифференциального и интегрального исчисления»</h3>
+    <p>Полный институтский курс в трёх томах. Эту книгу надо купить или взять в библиотеке</p>
+    <button class="btn second" type="button" data-copy="Фихтенгольц Г. М. Курс дифференциального и интегрального исчисления, 3 тома, Лань">Скопировать название для поиска</button>
+  </div>
+  <div class="card">
+    <p class="author">Московский университет</p>
+    <h3>Открытые видеолекции МГУ</h3>
+    <p>Если удобнее слушать, чем читать</p>
+    <a class="btn" href="https://teach-in.ru/course" target="_blank" rel="noopener">Открыть лекции</a>
+  </div>
+</section>
+
+<section id="logika">
+  <h2>Логика</h2>
+  <div class="card">
+    <p class="author">Александр Герасимов</p>
+    <h3>«Курс математической логики и теории вычислимости»</h3>
+    <p>Можно читать прямо сейчас, пока ищется книга Петра Новикова</p>
+    <a class="btn" href="https://old.mccme.ru/free-books/gerasimov-3ed-mccme.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+</section>
+
+<section id="aspirantura">
+  <h2>Аспирантура</h2>
+  <div class="card">
+    <p class="author">Алексей Пирковский</p>
+    <h3>«Спектральная теория и функциональные исчисления для линейных операторов»</h3>
+    <p>Функциональный анализ, самый трудный уровень на этой странице</p>
+    <a class="btn" href="https://old.mccme.ru/free-books/pirkovsky/pirkovsky-spectral.pdf" target="_blank" rel="noopener">Открыть книгу</a>
+  </div>
+</section>
+
+<section id="vengry">
+  <h2>Венгерские математики</h2>
+  <p class="note">Эти книги тоже ищут в магазине, в библиотеке или у букинистов</p>
+  <div class="card">
+    <p class="author">Дьёрдь Пойа</p>
+    <h3>«Математика и правдоподобные рассуждения»</h3>
+    <p>О том, как математик догадывается до решения</p>
+    <button class="btn second" type="button" data-copy="Пойа Д. Математика и правдоподобные рассуждения">Скопировать название для поиска</button>
+  </div>
+  <div class="card">
+    <p class="author">Рожа Петер</p>
+    <h3>«Игра с бесконечностью»</h3>
+    <p>Простым языком о серьёзной математике</p>
+    <button class="btn second" type="button" data-copy="Петер Р. Игра с бесконечностью">Скопировать название для поиска</button>
+  </div>
+  <div class="card">
+    <p class="author">Фридьеш Рисс и Бела Сёкефальви-Надь</p>
+    <h3>«Лекции по функциональному анализу»</h3>
+    <p>Уровень аспирантуры</p>
+    <button class="btn second" type="button" data-copy="Рисс Ф., Сёкефальви-Надь Б. Лекции по функциональному анализу">Скопировать название для поиска</button>
+  </div>
+</section>
+
+<section id="fizika">
+  <h2>Физика и графики</h2>
+  <p class="note">Ставить ничего не нужно, всё работает в браузере</p>
+  <div class="card">
+    <h3>Опыты по физике PhET</h3>
+    <p>Маятник, электрические цепи, закон Ома, оптика. На русском, бесплатно</p>
+    <a class="btn" href="https://phet.colorado.edu/ru/simulations/filter?subjects=physics&amp;type=html" target="_blank" rel="noopener">Открыть опыты</a>
+  </div>
+  <div class="card">
+    <h3>Графики и уравнения GeoGebra</h3>
+    <p>Строит графики функций, решает уравнения, чертит геометрию. Для себя бесплатно</p>
+    <a class="btn" href="https://www.geogebra.org/calculator" target="_blank" rel="noopener">Открыть GeoGebra</a>
+  </div>
+</section>
+
+<section id="programmy">
+  <h2>Программы для проектирования</h2>
+  <p class="note">Для моделей и деталей, после Автокада. Ставятся только на компьютер или ноутбук, на телефоне не работают</p>
+  <div class="card main">
+    <h3>КОМПАС-3D Home</h3>
+    <p>Начать лучше с этой программы. На русском, со встроенными уроками. Первые 60 дней бесплатно, потом 1490 рублей в год. Только для себя, не для заказов</p>
+    <a class="btn" href="https://kompas.ru/kompas-3d-home/download/" target="_blank" rel="noopener">Скачать КОМПАС</a>
+    <span class="where">Сайт попросит имя и почту, ссылка придёт письмом</span>
+  </div>
+  <div class="card">
+    <h3>T-FLEX CAD, учебная версия</h3>
+    <p>Бесплатно, на русском, открывает чертежи Автокада DWG. Только для учёбы, на распечатках будет пометка</p>
+    <a class="btn" href="https://www.tflexcad.ru/download/t-flex-cad-free/files.php" target="_blank" rel="noopener">Скачать T-FLEX</a>
+  </div>
+  <div class="card">
+    <h3>FreeCAD</h3>
+    <p>Бесплатно, можно и для платных заказов. Сайт на английском, для Windows выбрать 64-bit Installer</p>
+    <a class="btn" href="https://www.freecad.org/download/" target="_blank" rel="noopener">Скачать FreeCAD</a>
+  </div>
+</section>
+
+<section id="kak">
+  <h2>Как сохранить книгу себе</h2>
+  <div class="card">
+    <ul>
+      <li>На телефоне открыть книгу, нажать меню или «Поделиться» и выбрать «Скачать» или «Сохранить в файлы»</li>
+      <li>На ноутбуке открыть книгу и нажать значок со стрелкой вниз справа вверху</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>Ещё больше бесплатных книг</h3>
+    <p>Разделы по числам, алгебре, анализу и физике. Часть старых книг в формате DjVu, на ноутбуке их открывает бесплатная программа SumatraPDF</p>
+    <a class="btn second" href="https://math.ru/lib/" target="_blank" rel="noopener">Открыть библиотеку Math.ru</a>
+  </div>
+</section>
+
+<footer>
+  Бесплатные книги открываются с сайтов МЦНМО и Math.ru<br>
+  Читать и печатать для себя можно, продавать нельзя<br>
+  Проверено 18 декабря 2026 года
+</footer>
+
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(function (b) {
+  var label = b.textContent;
+  b.addEventListener('click', function () {
+    var text = b.dataset.copy;
+    function done(ok) { b.textContent = ok ? 'Скопировано' : text; setTimeout(function () { b.textContent = label; }, ok ? 1800 : 8000); }
+    function old() {
+      var t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0';
+      document.body.appendChild(t); t.select(); var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      t.remove(); done(ok);
+    }
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(function () { done(true); }, old);
+    else old();
+  });
+});
+</script>
+</body>
+</html>
