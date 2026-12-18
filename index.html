@@ -6,9 +6,9 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="color-scheme" content="light">
 <title>Книги по высшей математике и программы для проектирования</title>
-<meta name="description" content="Учебники от Новикова до аспирантуры, физика в браузере и программы для деталей">
+<meta name="description" content="Учебники по логике, алгебре и анализу до аспирантуры, физика в браузере и программы для деталей">
 <meta property="og:title" content="Книги по высшей математике и программы для проектирования">
-<meta property="og:description" content="Учебники от Новикова до аспирантуры, физика в браузере и программы для деталей">
+<meta property="og:description" content="Учебники по логике, алгебре и анализу до аспирантуры, физика в браузере и программы для деталей">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231d3f7a'/%3E%3Ctext x='16' y='24' font-size='24' text-anchor='middle' fill='white' font-family='Georgia'%3E∫%3C/text%3E%3C/svg%3E">
 <style>
   :root { --ink:#17233b; --soft:#3d4a63; --blue:#1d4f9e; --blue-dark:#163d7c; --grid:#e8eff8; --field:#d9534f; --card:#fff; --line:#c5d3e6; }
@@ -45,6 +45,9 @@
   .btn.second { background:#fff; color:var(--blue); }
   .btn.second:hover { background:#eef4fc; }
   a:focus-visible, button:focus-visible { outline:3px solid #f0a020; outline-offset:3px; }
+  h2 + .card { margin-top:16px; }
+  .now { margin-top:18px; padding-top:16px; border-top:1.5px dashed var(--line); }
+  .now p { margin:0 0 12px; }
   .where { display:block; color:var(--soft); font-size:18px; margin-top:10px; }
   ul { margin:0; padding-left:1.1em; }
   li { margin:0 0 10px; }
@@ -66,10 +69,10 @@
   <h1>Книги по высшей математике и программы для проектирования</h1>
   <p class="lead">Книги с кнопкой «Открыть книгу» бесплатные, открываются сразу на телефоне и на ноутбуке</p>
   <nav aria-label="Разделы">
-    <a href="#novikov">Новиков</a>
+    <a href="#spisok">Главные книги</a>
+    <a href="#dop">Дополнительно</a>
     <a href="#chisla">Числа</a>
     <a href="#matan">Матанализ</a>
-    <a href="#logika">Логика</a>
     <a href="#aspirantura">Аспирантура</a>
     <a href="#vengry">Венгры</a>
     <a href="#fizika">Физика</a>
@@ -77,27 +80,66 @@
   </nav>
 </header>
 
-<section id="novikov">
-  <h2>Новиков</h2>
-  <p class="note">Подходят три автора с этой фамилией. Бесплатного законного файла этих книг не нашлось, их ищут в библиотеке, в магазине или у букинистов</p>
+<section id="spisok">
+  <h2>Главные книги</h2>
+  <p class="note">Книги из списка старые, бесплатных законных файлов не нашлось. Название можно скопировать и найти книгу в библиотеке или у букинистов. Под каждой стоит бесплатная книга на ту же тему, её можно читать сразу</p>
 
   <div class="card main">
-    <p class="author">Пётр Новиков</p>
+    <p class="author">1. Пётр Новиков</p>
     <h3>«Элементы математической логики»</h3>
-    <p>Классический учебник логики, издательство «Наука», 1973 год. Для развития логики подходит больше всего</p>
-    <button class="btn second" type="button" data-copy="Новиков П. С. Элементы математической логики, Наука, 1973">Скопировать название для поиска</button>
+    <p>«Наука», 1973 год, серия «Математическая логика и основания математики»</p>
+    <button class="btn second" type="button" data-copy="Новиков П. С. Элементы математической логики, Наука, 1973">Скопировать название</button>
+    <div class="now"><p>Читать сразу на эту тему<br><b>Александр Герасимов, «Курс математической логики и теории вычислимости»</b></p>
+    <a class="btn" href="https://old.mccme.ru/free-books/gerasimov-3ed-mccme.pdf" target="_blank" rel="noopener">Открыть книгу</a></div>
   </div>
-  <div class="card">
-    <p class="author">Фёдор Новиков</p>
-    <h3>«Дискретная математика для бакалавров и магистров»</h3>
-    <p>Институтский учебник, издательство «Питер», 2014 год</p>
-    <button class="btn second" type="button" data-copy="Новиков Ф. А. Дискретная математика для бакалавров и магистров, Питер, 2014">Скопировать название для поиска</button>
+
+  <div class="card main">
+    <p class="author">2. Александр Курош</p>
+    <h3>«Лекции по общей алгебре»</h3>
+    <p>«Наука», 1973 год</p>
+    <button class="btn second" type="button" data-copy="Курош А. Г. Лекции по общей алгебре, Наука, 1973">Скопировать название</button>
+    <div class="now"><p>Читать сразу на эту тему, группы с самого начала<br><b>Валерий Алексеев, «Теорема Абеля в задачах и решениях»</b></p>
+    <a class="btn" href="https://math.ru/lib/files/pdf/alekseev.pdf" target="_blank" rel="noopener">Открыть книгу</a></div>
   </div>
+
+  <div class="card main">
+    <p class="author">3. Казимир Куратовский и Анджей Мостовский</p>
+    <h3>«Теория множеств»</h3>
+    <p>«Мир», 1970 год. Читать до 99 страницы</p>
+    <button class="btn second" type="button" data-copy="Куратовский К., Мостовский А. Теория множеств, Мир, 1970">Скопировать название</button>
+    <div class="now"><p>Читать сразу на эту тему<br><b>Николай Верещагин и Александр Шень, «Начала теории множеств»</b></p>
+    <a class="btn" href="https://old.mccme.ru/free-books/shen/shen-logic-part1-5ed.pdf" target="_blank" rel="noopener">Открыть книгу</a></div>
+  </div>
+</section>
+
+<section id="dop">
+  <h2>Дополнительно</h2>
+
   <div class="card">
-    <p class="author">Сергей Новиков и Искандер Тайманов</p>
-    <h3>«Современные геометрические структуры и поля»</h3>
-    <p>Геометрия для аспирантуры</p>
-    <button class="btn second" type="button" data-copy="Новиков С. П., Тайманов И. А. Современные геометрические структуры и поля">Скопировать название для поиска</button>
+    <p class="author">1. Фридьеш Рисс и Бела Сёкефальви-Надь</p>
+    <h3>«Лекции по функциональному анализу»</h3>
+    <p>«Мир», 1979 год. Ради интегрирования по Лебегу</p>
+    <button class="btn second" type="button" data-copy="Рисс Ф., Сёкефальви-Надь Б. Лекции по функциональному анализу, Мир, 1979">Скопировать название</button>
+    <div class="now"><p>Читать сразу про интеграл Лебега<br><b>Владимир Богачев, лекции «Мера и интеграл», Высшая школа экономики</b></p>
+    <a class="btn" href="https://math.hse.ru/data/2022/12/16/1687282552/Matan3-final1612.pdf" target="_blank" rel="noopener">Открыть лекции</a></div>
+  </div>
+
+  <div class="card">
+    <p class="author">2. Анатолий Мальцев</p>
+    <h3>«Основы линейной алгебры»</h3>
+    <p>1970 год</p>
+    <button class="btn second" type="button" data-copy="Мальцев А. И. Основы линейной алгебры, 1970">Скопировать название</button>
+    <div class="now"><p>Читать сразу на эту тему<br><b>Израиль Гельфанд, «Лекции по линейной алгебре»</b></p>
+    <a class="btn" href="https://old.mccme.ru/free-books/linalg/gelfand.pdf" target="_blank" rel="noopener">Открыть книгу</a></div>
+  </div>
+
+  <div class="card">
+    <p class="author">3. Алексей Маркушевич</p>
+    <h3>«Краткий курс теории аналитических функций»</h3>
+    <p>Есть издание 1978 года</p>
+    <button class="btn second" type="button" data-copy="Маркушевич А. И. Краткий курс теории аналитических функций">Скопировать название</button>
+    <div class="now"><p>Читать сразу на эту тему<br><b>Сергей Львовский, «Лекции по комплексному анализу»</b></p>
+    <a class="btn" href="https://old.mccme.ru/free-books/lvovski/lvovski-complan.pdf" target="_blank" rel="noopener">Открыть книгу</a></div>
   </div>
 </section>
 
@@ -141,32 +183,16 @@
     <a class="btn" href="https://old.mccme.ru/free-books/mmmf-lectures/book.23.pdf" target="_blank" rel="noopener">Открыть книгу</a>
   </div>
   <div class="card">
-    <p class="author">Сергей Львовский</p>
-    <h3>«Лекции по комплексному анализу»</h3>
-    <p>Функции комплексного переменного, старшие курсы</p>
-    <a class="btn" href="https://old.mccme.ru/free-books/lvovski/lvovski-complan.pdf" target="_blank" rel="noopener">Открыть книгу</a>
-  </div>
-  <div class="card">
     <p class="author">Григорий Фихтенгольц</p>
     <h3>«Курс дифференциального и интегрального исчисления»</h3>
     <p>Полный институтский курс в трёх томах. Эту книгу надо купить или взять в библиотеке</p>
-    <button class="btn second" type="button" data-copy="Фихтенгольц Г. М. Курс дифференциального и интегрального исчисления, 3 тома, Лань">Скопировать название для поиска</button>
+    <button class="btn second" type="button" data-copy="Фихтенгольц Г. М. Курс дифференциального и интегрального исчисления, 3 тома, Лань">Скопировать название</button>
   </div>
   <div class="card">
     <p class="author">Московский университет</p>
     <h3>Открытые видеолекции МГУ</h3>
     <p>Если удобнее слушать, чем читать</p>
     <a class="btn" href="https://teach-in.ru/course" target="_blank" rel="noopener">Открыть лекции</a>
-  </div>
-</section>
-
-<section id="logika">
-  <h2>Логика</h2>
-  <div class="card">
-    <p class="author">Александр Герасимов</p>
-    <h3>«Курс математической логики и теории вычислимости»</h3>
-    <p>Можно читать прямо сейчас, пока ищется книга Петра Новикова</p>
-    <a class="btn" href="https://old.mccme.ru/free-books/gerasimov-3ed-mccme.pdf" target="_blank" rel="noopener">Открыть книгу</a>
   </div>
 </section>
 
@@ -181,25 +207,19 @@
 </section>
 
 <section id="vengry">
-  <h2>Венгерские математики</h2>
+  <h2>Ещё венгерские авторы</h2>
   <p class="note">Эти книги тоже ищут в магазине, в библиотеке или у букинистов</p>
   <div class="card">
     <p class="author">Дьёрдь Пойа</p>
     <h3>«Математика и правдоподобные рассуждения»</h3>
     <p>О том, как математик догадывается до решения</p>
-    <button class="btn second" type="button" data-copy="Пойа Д. Математика и правдоподобные рассуждения">Скопировать название для поиска</button>
+    <button class="btn second" type="button" data-copy="Пойа Д. Математика и правдоподобные рассуждения">Скопировать название</button>
   </div>
   <div class="card">
     <p class="author">Рожа Петер</p>
     <h3>«Игра с бесконечностью»</h3>
     <p>Простым языком о серьёзной математике</p>
-    <button class="btn second" type="button" data-copy="Петер Р. Игра с бесконечностью">Скопировать название для поиска</button>
-  </div>
-  <div class="card">
-    <p class="author">Фридьеш Рисс и Бела Сёкефальви-Надь</p>
-    <h3>«Лекции по функциональному анализу»</h3>
-    <p>Уровень аспирантуры</p>
-    <button class="btn second" type="button" data-copy="Рисс Ф., Сёкефальви-Надь Б. Лекции по функциональному анализу">Скопировать название для поиска</button>
+    <button class="btn second" type="button" data-copy="Петер Р. Игра с бесконечностью">Скопировать название</button>
   </div>
 </section>
 
@@ -255,7 +275,7 @@
 </section>
 
 <footer>
-  Бесплатные книги открываются с сайтов МЦНМО и Math.ru<br>
+  Бесплатные книги открываются с сайтов МЦНМО, Math.ru и ВШЭ<br>
   Читать и печатать для себя можно, продавать нельзя<br>
   Проверено 18 декабря 2026 года
 </footer>
